@@ -1,0 +1,12 @@
+
+# System files
+*.sys
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Swap files
+*.swp
